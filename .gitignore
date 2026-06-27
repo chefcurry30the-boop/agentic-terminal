@@ -1,0 +1,22 @@
+# Binaries
+/agentic
+/bin/
+*.exe
+
+# SwiftPM build artifacts
+app/.build/
+app/build/
+app/.swiftpm/
+*.xcworkspace/
+*.xcodeproj/
+
+# Coordinator runtime data
+.agentic/
+
+# macOS
+.DS_Store
+
+# Go
+vendor/
+*.test
+*.out
